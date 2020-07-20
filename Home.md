@@ -110,7 +110,7 @@ Then after you create a `registration_controller.rb`. It is a devise extension. 
 >GOTCHA! in the routes you will have to update the routes as below
 
 ```ruby=
-devise_for :users, controllers=> {registrations:'registrations'}
+devise_for :users, :controllers=> {registrations:'registrations'}
 ```
 
 
